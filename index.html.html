@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janhavi Tapkir Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg,#ffe5ec,#ffc2d1,#ffb3c6);
+            color:#5a3e4d;
+            overflow-x:hidden;
+        }
+
+        /* NAVBAR */
+
+        nav{
+            position:fixed;
+            top:0;
+            width:100%;
+            padding:18px 0;
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            background:rgba(255,255,255,0.25);
+            backdrop-filter:blur(15px);
+            z-index:1000;
+            box-shadow:0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        nav a{
+            margin:0 18px;
+            text-decoration:none;
+            color:#5a3e4d;
+            font-size:18px;
+            transition:0.3s;
+            font-weight:500;
+        }
+
+        nav a:hover{
+            color:#ff4d6d;
+        }
+
+        /* SECTIONS */
+
+        section{
+            min-height:100vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            padding:100px 20px;
+            text-align:center;
+        }
+
+        section h2{
+            font-size:42px;
+            margin-bottom:25px;
+            color:#ff4d6d;
+        }
+
+        /* HOME */
+
+        #home h1{
+            font-size:70px;
+        }
+
+        .first-name{
+            font-family:'Great Vibes',cursive;
+            font-size:90px;
+            color:#ff4d6d;
+            animation:glow 2s infinite alternate;
+        }
+
+        .last-name{
+            font-family:'Playfair Display',serif;
+            font-size:70px;
+        }
+
+        #home p{
+            margin-top:15px;
+            font-size:24px;
+            font-weight:500;
+        }
+
+        @keyframes glow{
+            from{
+                text-shadow:0 0 10px #ff99ac;
+            }
+            to{
+                text-shadow:0 0 25px #ff4d6d;
+            }
+        }
+
+        /* ABOUT */
+
+        #about{
+            background:rgba(255,255,255,0.35);
+            backdrop-filter:blur(12px);
+            border-radius:30px;
+            margin:40px auto;
+            padding:50px;
+            width:85%;
+            box-shadow:0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        #about p{
+            max-width:850px;
+            font-size:20px;
+            line-height:2;
+            color:#5a3e4d;
+        }
+
+        /* SKILLS */
+
+        .skills-list{
+            display:flex;
+            flex-direction:column;
+            gap:20px;
+            width:100%;
+            align-items:center;
+            margin-top:20px;
+        }
+
+        .skill{
+            background:white;
+            padding:18px 30px;
+            border-radius:20px;
+            width:320px;
+            font-weight:bold;
+            font-size:20px;
+            animation:float 3s ease-in-out infinite;
+            box-shadow:0 4px 12px rgba(0,0,0,0.08);
+            transition:0.3s;
+        }
+
+        .skill:hover{
+            transform:scale(1.05);
+        }
+
+        @keyframes float{
+            0%,100%{
+                transform:translateY(0);
+            }
+
+            50%{
+                transform:translateY(-8px);
+            }
+        }
+
+        /* PROJECTS */
+
+        .project-list{
+            margin-top:20px;
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            gap:20px;
+        }
+
+        .project{
+            background:rgba(255,255,255,0.7);
+            backdrop-filter:blur(10px);
+            padding:25px;
+            border-radius:20px;
+            transition:0.4s;
+            display:block;
+            text-decoration:none;
+            color:#5a3e4d;
+            box-shadow:0 5px 15px rgba(0,0,0,0.08);
+            width:380px;
+        }
+
+        .project:hover{
+            transform:translateY(-8px) scale(1.03);
+            background:white;
+        }
+
+        .project h3{
+            margin-bottom:10px;
+            color:#ff4d6d;
+        }
+
+        .project p{
+            font-size:15px;
+            line-height:1.7;
+        }
+
+        /* CONTACT */
+
+        form{
+            display:flex;
+            flex-direction:column;
+            width:350px;
+            gap:18px;
+            margin-top:20px;
+        }
+
+        input,textarea{
+            padding:14px;
+            border:none;
+            outline:none;
+            border-radius:15px;
+            background:rgba(255,255,255,0.7);
+            backdrop-filter:blur(10px);
+        }
+
+        button{
+            padding:14px;
+            border:none;
+            border-radius:15px;
+            background:#ff4d6d;
+            color:white;
+            font-size:16px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:#e63956;
+            transform:scale(1.03);
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:768px){
+
+            .first-name{
+                font-size:65px;
+            }
+
+            .last-name{
+                font-size:50px;
+            }
+
+            #home h1{
+                font-size:50px;
+            }
+
+            nav a{
+                margin:10px;
+                font-size:16px;
+            }
+
+            #about{
+                width:92%;
+                padding:30px;
+            }
+
+            #about p{
+                font-size:17px;
+            }
+
+            .project{
+                width:90%;
+            }
+
+            .skill{
+                width:90%;
+            }
+
+            form{
+                width:90%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- HOME -->
+
+    <section id="home">
+
+        <h1>
+            <span class="first-name">Janhavi</span>
+            <span class="last-name"> Tapkir</span>
+        </h1>
+
+        <p>Engineering Student at MITAOE</p>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am a first-year engineering student with a strong curiosity for how technology works and a growing passion for innovation and creativity. 
+            I enjoy exploring new ideas, learning modern technologies, and improving my problem-solving skills through practical projects and continuous learning.
+            <br><br>
+
+            Currently, I am building my foundation in programming, web development, and computer science concepts while exploring the field of Data Science. 
+            I believe in staying consistent, learning from every experience, and pushing myself beyond my comfort zone.
+            <br><br>
+
+            Apart from academics, I enjoy designing creative projects, experimenting with new tools, and developing skills that help me grow both personally and professionally. 
+            My goal is to become a skilled engineer who can create impactful and meaningful solutions using technology.
+        </p>
+
+    </section>
+
+    <!-- EDUCATION -->
+
+    <section id="education">
+
+        <h2>Education</h2>
+
+        <div class="project-list">
+
+            <div class="project">
+                🎓 BTech Computer Science (Data Science) – FY Ongoing
+            </div>
+
+            <div class="project">
+                📚 HSC – Class 12 (Science) – 78%
+            </div>
+
+            <div class="project">
+                🏆 SSC – Class 10 – 91%
+            </div>
+
+            <div class="project">
+                📈 MHT-CET – 90 Percentile
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="skills-list">
+
+            <div class="skill">💻 HTML</div>
+
+            <div class="skill">🎨 CSS</div>
+
+            <div class="skill">🐍 Python</div>
+
+            <div class="skill">⚡ C++</div>
+
+            <div class="skill">🖥️ C Programming</div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <div class="project-list">
+
+            <div class="project">
+
+                <h3>🌐 Student Portfolio Website</h3>
+
+                <p>
+                    Designed and developed a responsive personal portfolio website using HTML and CSS to showcase education, skills, certificates, and projects in an aesthetic way.
+                </p>
+
+            </div>
+
+            <div class="project">
+
+                <h3>🧮 Basic Calculator in Python</h3>
+
+                <p>
+                    Created a calculator application using Python that performs basic arithmetic operations such as addition, subtraction, multiplication, and division.
+                </p>
+
+            </div>
+
+            <div class="project">
+
+                <h3>📝 To-Do List App</h3>
+
+                <p>
+                    Developed a simple task management application to add, organize, and remove daily tasks while improving programming logic and user interaction skills.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CERTIFICATES -->
+
+    <section id="certificates">
+
+        <h2>Certificates</h2>
+
+        <div class="project-list">
+
+            <a href="nasscom.pdf" target="_blank" class="project">
+                🏅 Nasscom Certificate
+            </a>
+
+            <a href="claude101.pdf" target="_blank" class="project">
+                🤖 Claude 101
+            </a>
+
+            <a href="aifluency.pdf" target="_blank" class="project">
+                ✨ AI Fluency for Students
+            </a>
+
+            <a href="framework.pdf" target="_blank" class="project">
+                🧠 AI Fluency Framework & Foundation
+            </a>
+
+            <a href="nonprofit.pdf" target="_blank" class="project">
+                💡 AI Fluency for Nonprofits
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <form>
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea rows="5" placeholder="Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </section>
+
+</body>
+</html>
